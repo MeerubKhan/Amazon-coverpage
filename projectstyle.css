@@ -1,0 +1,362 @@
+/*universal property*/
+*{
+margin:0;
+font-family: Ariel;
+border:border-box;
+}
+
+/*navbar properties*/
+#navbar{
+height:60px;
+background-color: #0f1111;
+color:white;
+display:flex;
+align-items: center;/*to bring the contnet of nav bar in center*/
+justify-content: space-around;
+
+}
+/*amazon logo*/
+.navlogo{
+    height:50px;
+    width:100px;
+}
+.logo{
+height:50px;
+background-image: url("logo.jpeg");
+width:100%;
+background-size: cover;
+background-position: center;
+}
+/*hover*/
+.border{
+    border:1px,solid,transparent;
+}
+.border:hover{
+    border:1px,solid,white;
+}
+/*Address*/
+.add-first{
+font-size:14px;
+color: gainsboro;
+margin-left: 20px;
+}
+.add-sec{
+font-size: 20px;
+margin-left:5px;
+
+}
+/*To make the alignment of text in a div: so that pakistan comes with the icon*/
+.add-icon{
+    display:flex;
+    align-items: center;
+}
+/*above same step with the search nav-bar*/
+.search{
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width:640px;
+    height:40px;
+}
+
+.search-tab{
+    width:100%; /*To occupy all the space*/
+    height:30px;
+    border:none;
+}
+
+/*To change the hover color for search tab*/
+.search-tab:hover{
+    border:2px,solid, #febd68;
+}
+
+.search-icon:hover{
+    background-color:#febd68b0 ;
+}
+
+.all{
+    width:50px;
+    height:32px;
+    background-color: #f3f3f3;
+    /*to center text but not box*/
+    text-align: center;
+    border-top-left-radius:4px;
+    border-bottom-left-radius:4px;
+    border:none;
+}
+
+.search-icon{
+    width:50px;
+    height:32px;
+    background-color:black;
+    border-top-right-radius:4px;
+    border-bottom-right-radius:4px;
+    border:none;
+    /*to center box not text*/
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    background-color: #febd68;
+}
+
+/*Box 4 & 5*/
+.box4-5-sec{
+font-size: 0.95rem;
+}
+.box4-5{
+    font-size: 0.85rem;
+    color: gainsboro;
+}
+
+.cart i{
+    font-size:25px;
+}
+.cart{
+    font-size: 0.85rem;
+}
+
+/*-------------------PANEL---------------*/
+.panel{
+    display: flex;
+    height:40px;
+    background-color: #1b2525;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.panel-other{
+    display:flex;
+    width:75%;
+}
+p{
+   margin-left: 20px;
+}
+.last{
+    margin-right: 0px;
+}
+
+                                    /*kitchen image*/
+.kitchen{
+    background-image: url("amazonBG.jpg");
+    height:350px;
+    background-size: cover;
+    /*to bring its div content at the centre we made it whole as a flex(*/
+    display: flex;
+    justify-content: center;
+    align-items:end;
+
+}
+.kitchen-text{
+    background-color:#f3f3f3;
+    height:30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width:90%;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+.kitchen-text a{
+    font-size: 14px;
+    color: #1b2525;
+}
+a:hover{
+    color:blue;
+}
+
+
+/*Shop content is the parent div in which all the 8 sections come*/
+/*shop-content------------Box1---------------*/
+.shop-content{
+    display:flex;
+    /*to create space between boxes*/
+    flex-wrap: wrap;/*by this in one line only 4 boxes appear*/
+    justify-content: space-evenly;
+    background-color:rgba(216, 59, 216, 0.562);
+;
+}
+.box{
+    height:100px;
+    width: 23%;
+    height:370px;
+    background-color: white;
+    padding:20px 0px 15px;
+}
+.game-img{
+    background-image: url("gaming.jpg");
+    height:300px;
+    background-size:cover;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+}
+.box1-content{
+    margin-left:10px;
+    margin-right: 10px;
+
+}
+
+/*shop-content------------Box2---------------*/
+.dress-img1{
+    display:flex;
+    justify-content: space-evenly;
+}
+.dress-img2{
+    display:flex;
+    justify-content: space-evenly;
+    margin-top:20px;
+
+}
+.i{
+    background-color: white;
+
+    height:150px;
+    width:150px;
+}
+.img1{
+background-image: url("img1.png");
+background-size:contain;         /* This fits the whole image */
+background-position:center;      /* Centers the image */
+background-repeat:no-repeat;
+background-size: 100%;
+}
+.img2{
+background-image: url("img2.png");
+background-size:contain;         /* This fits the whole image */
+background-position:center;      /* Centers the image */
+background-repeat:no-repeat;
+background-size: 100%;
+}
+.img3{
+    background-image: url("img3.png");
+    background-size:contain;         /* This fits the whole image */
+  background-position:center;      /* Centers the image */
+  background-repeat:no-repeat;
+  background-size: 100%;
+}
+.img4{
+    background-image: url("img4.jpeg");
+    background-size:contain;         /* This fits the whole image */
+    background-position:center;      /* Centers the image */
+    background-repeat:no-repeat;
+    background-size: 100%;
+}
+.box2-content{
+    margin-left:10px;
+    margin-right: 10px;
+
+}
+
+/*shop-content-------------Box-3---------*/
+.home-img{
+    height:300px;
+    background-size:cover;
+    background-position: center;
+    background-size: 150%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+}
+.box3-content{
+    margin-left:10px;
+    margin-right: 10px;
+
+}
+
+/*shop-content-------------Box-4---------*/
+.kitchen-img{
+    height:300px;
+    background-size:cover;
+    background-position: center;
+    background-size: 150%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    image-rendering:crisp-edges;
+   
+}
+.box4-content{
+    margin-left:10px;
+    margin-right: 10px;
+
+}
+
+.img{
+    height:300px;
+    background-size:contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    image-rendering:auto;
+}
+
+.toy-img{
+    background-size: 90%;
+}
+
+.deal-img{
+margin-left:10px;
+margin-right:10px;
+}
+
+.lastbox{
+    background-color: white;
+    color: #1b2525;
+    height:50px;
+    display: flex;
+    justify-content:center;
+}
+.lastbox a{
+    color: blue;
+}
+
+
+
+
+.panel1{
+    background-color: rgb(110, 109, 109);
+    color:white;
+    display: flex;
+    justify-content: center;
+}
+
+.panel2{
+    height:400px;
+    background-color: #1b2525;
+    display: flex;
+    color: white;
+    justify-content:space-evenly;
+}
+
+ul a{
+    display: block;
+}
+
+.panel2 p{
+    margin-top: 20px;
+    font-size:1.25rem;
+    margin-left: 0px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
