@@ -1,0 +1,1 @@
+This is an amazon cover page project having the links that open directly to the designated section of amazon. For example in the cover if you select the gaming shop now it will open the gaming side of amazon website.
